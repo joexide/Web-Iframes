@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang = "eng">
+    <head>
+   <meta name="viewport" content="width=device-width, initial scale=1.0"> 
+   <title>Forum</title>
+   <link rel="stylesheet" href="1.css">
+</head>
+<body>
+<header>
+  <div class= "mainc">
+    <form action="/submit" method="POST"> <!--creates a forum where the user can input data-->
+    <div class = "text"> <!--creates a label where is writting Nume:-->
+        <label>Nume:</label>
+        </div>
+
+     <div class="box">
+        <input type="text" id="name" name="name"> <!--the user can input the name-->
+        </div>
+
+        <div class="text">
+            <label>Prenume:</label>
+            </div>
+
+        <div class="box">
+        <input type="text" id="email" name="email">
+     </div>
+
+     <div class="text">
+        <p>Activitate preferata:</p>
+        </div>
+           <!--creates a group of checkboxes where the user can select multiple options-->
+        <div class="checkbox">
+            <label><input type="checkbox" name="activity">Desen</label><br>
+            <label><input type="checkbox" name="activity">Citit</label><br>
+            <label><input type="checkbox" name="activity">Seriale</label><br>
+            <label><input type="checkbox" name="activity">Alergat</label><br>
+          </div>  
+
+          <div class = "text">
+            <p>Limbaje preferate:</p>
+          </div>
+
+          <div class="checkbox">
+            <label><input type="checkbox" name="activity">C/C++</label><br>
+            <label><input type="checkbox" name="activity">Python</label><br>
+            <label><input type="checkbox" name="activity">Java</label><br>
+            <label><input type="checkbox" name="activity">JavaScript</label><br>
+          </div>
+
+          <div class="text">
+            <p>Sexul:</p>
+          </div>
+          <!--creates a group of radio buttons where the user can select only one option-->
+          <div class="checkbox">
+            <label><input type="radio" name="activity">Masculin</label><br>
+            <label><input type="radio" name="activity">Feminin</label><br>
+            <label><input type="radio" name="activity">Altele</label><br>
+          </div>
+
+          <div class="radio">
+          <label>Alegeti facultatea:<select name="faculty">
+        <option>Automatica si Calculatoare</option>
+        <option>Facultatea de Inginerie in Limbi Straine</option>
+        <option>Electronica, Telecomunicatii si Tehnologii Informationale</option>
+        <option>Inginerie Electrica</option>
+        <option>Energetica</option>
+        <option>Mecanica si Mecatronica</option>
+        <option>Inginerie Industriala si Robotica</option>
+        <option>Inginerie in Transporturi</option>
+        <option>Inginerie Aerospatiala</option>
+        <option>Ingineria Sistemelor Biotehnice</option>
+        <option>Inginerie Chimica si Biotehnologii</option>
+        <option>Inginerie Medicala</option>
+        <option>Antreprenoriat, Ingineria Afacerilor si Management</option>
+        <option>Stiinta si Ingineria Matrialelor</option>
+        </select>
+        </label>
+          </div>
+
+          <!--creates a submit button-->
+         <div class="submit & Reset"><br>
+            <input type="submit"><br><br>
+            <input type="reset">
+         </div> 
+        
+</form>
+</div>
+</header>
+</div>
+</div>
+</body>
+</html>
+

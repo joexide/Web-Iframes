@@ -1,0 +1,129 @@
+#main2 {
+    background-color: #f5e2e2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    height: 100%;
+    color: #f5e2e2;
+    min-height: 100vh; 
+    color: #263454;  
+
+}
+/*changes color when clicked*/
+.bk {
+    padding: 10px 20px;
+    background-color: #90ee90;
+    color: white;
+    margin-top: 30px;  
+    border-radius: 15px;
+    margin-left: 10px;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.3s;
+    
+}
+/*changes the background of the next .bk*/
+/* + is used to target the element directly after the hovered element*/
+#color:checked + .bk {
+    background-color: #d99ad2;
+}
+/*changes color when hoverd*/
+.bn {
+    padding: 10px 30px;
+    background-color: #90ee90;
+    color: white;
+    margin-top: 50px;
+    margin-left: 10px;  
+    border-radius: 15px;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.3s;
+    
+}
+
+/*changes shape when clicked*/
+.bb {
+    padding: 10px 20px;
+    background-color: #318ea8;
+    color: white;
+    border-radius: 15px;
+    margin-right: 60px;
+    margin-top: 15px;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.3s ease;
+
+}
+/*styling the links as buttons*/
+.button {
+        display: inline-block;
+        padding: 10px 20px;
+        margin-right: 5px;
+        margin-left: 10px;
+        color: white;;
+        background-color: #afda07;
+        border-radius: 15px;
+        cursor: pointer;
+        text-decoration: none;
+        margin-top: 30px;
+}
+/*styling the links as buttons*/
+.button0 {
+    display: inline-block;
+        padding: 10px 20px;
+        margin-left: 10px;
+        color: white;;
+        background-color: #afda07;
+        border-radius: 15px;
+        cursor: pointer;
+        text-decoration: none;
+        margin-top: 10px;
+}
+
+/*changes the shape of the next .bb*/
+/* + is used to target the element disrectly after the clicked element*/
+#color3:checked + .bb {
+    border-radius: 50%;
+    padding: 20px;
+    width: 80px;
+    height: 80px;
+    background-color: #318ea8;
+}
+
+/*changes the background of the next .bn*/
+/* + is used to target the element directly after the hovered element*/
+#color1:hover + .bn {
+    background-color: #1d4ed8;
+}
+/*the element to hover over*/
+.hover-container {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    color: #263454;
+    font-weight: bold;
+    margin-left: 70px;
+    margin-top: 20px;
+}
+
+/*his is the tooltip-style text that appears when you hover over .hover-container*/
+.hover-text {
+  visibility: hidden;     
+  color: #263454;
+  padding: 6px 10px;
+  position: absolute;
+  left: 100px;           
+  top: 50%;
+  transform: translateY(-50%); 
+  white-space: nowrap; 
+  
+}
+/*when the user hovers over an element with class hover-container*/
+/*the child element inside .hover-container*/
+/*together select .hover-text that is inside hovered .hover-container*/
+.hover-container:hover .hover-text {
+    visibility: visible;
+    opacity: 1;
+}
